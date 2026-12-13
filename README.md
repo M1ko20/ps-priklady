@@ -1,7 +1,10 @@
 # PS příklady
 
-Pomůcka na praktickou část z Pravděpodobnosti a statistiky: vybereš typ úlohy, doplníš čísla nebo nahraješ soubor a stránka spočítá výsledky i s postupem.
+Dvě stránky k praktické části z Pravděpodobnosti a statistiky:
 
-Stáhni `index.html` a otevři ho v prohlížeči. Funguje bez internetu a nahraná data zůstávají v počítači.
+- `index.html`: kalkulačky. Vybereš typ úlohy, doplníš čísla nebo nahraješ soubor a spočítá se výsledek i s postupem.
+- `postupy.html`: jak poznat, co použít, trénink rozhodování a řešené příklady krok za krokem v R.
+
+Stáhni oba soubory do jedné složky a otevři je v prohlížeči. Fungují bez internetu a nahraná data zůstávají v počítači.
 
 Výsledky si vždycky ověř, za správnost nikdo neručí. Vzorce sází [KaTeX](https://katex.org) (licence MIT).
